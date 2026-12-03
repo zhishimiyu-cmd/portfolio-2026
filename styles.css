@@ -504,9 +504,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .product-card:hover .product-card__media { box-shadow: 0 30px 50px rgba(0,0,0,.14); }
 .product-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .75s var(--ease), filter .35s ease; }
 .product-card:hover .product-card__media img { transform: scale(1.035); filter: saturate(1.06); }
-.product-card__label { position: absolute; z-index: 2; top: 25%; left: 9.8%; color: #050505; pointer-events: none; }
-.product-card__label strong { display: block; font-size: clamp(44px, 4.167vw, 80px); font-weight: 900; line-height: 1.2; letter-spacing: -.07em; }
-.product-card__label span { display: block; margin-top: 10px; font-size: clamp(24px, 2.083vw, 40px); line-height: 1.2; letter-spacing: -.045em; }
+.product-card__label { position: absolute; z-index: 2; top: 23.2%; left: 9.8%; color: #050505; pointer-events: none; }
+.product-card__label strong { display: block; font-size: clamp(44px, 4.167vw, 80px); font-weight: 900; line-height: 1.35; letter-spacing: -.07em; }
+.product-card__label span { display: block; margin-top: 0; font-size: clamp(16px, 1.25vw, 24px); line-height: 2; letter-spacing: -.025em; }
 .product-card__body { padding-top: 28px; }
 .product-card__body h2 { font-size: clamp(19px, 1.35vw, 26px); font-weight: 400; line-height: 1.2; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
@@ -664,9 +664,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   .spark { width: 140px; right: -25px; top: 25%; }
   .filter-bar { padding-block: 14px; }
   .product-grid { grid-template-columns: 1fr; gap: 52px; }
-  .product-card__label { top: 23%; }
+  .product-card__label { top: 23.2%; }
   .product-card__label strong { font-size: clamp(44px, 14vw, 70px); }
-  .product-card__label span { font-size: clamp(24px, 8vw, 36px); }
+  .product-card__label span { font-size: clamp(14px, 4.4vw, 18px); }
   .contact-main { grid-template-columns: 1fr; gap: 70px; padding-block: 70px 0; }
   .contact-data { padding-top: 0; }
   .contact-section { padding-bottom: 180px; }
