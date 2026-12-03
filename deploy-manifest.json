@@ -1,14 +1,16 @@
 {
-  "htmlPages": 17,
-  "files": 352,
+  "htmlPages": 18,
+  "files": 416,
   "filesByType": {
-    ".html": 17,
-    ".svg": 10,
     ".css": 2,
+    ".html": 18,
+    ".jpg": 308,
     ".js": 1,
-    ".png": 26,
-    ".jpg": 274,
     ".mp4": 12,
+    ".png": 49,
+    ".svg": 14,
+    ".webm": 1,
+    ".webp": 1,
     ".woff2": 10
   }
 }
